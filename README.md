@@ -1,8 +1,8 @@
 # DSC8203 Data Science Lifecycle: Drug Safety Report Triage
 
 **Course:** DSC8203 Data Science Lifecycle, MSc Data Science, Uganda Christian University (Advent 2026)
-**Group:** B40341 and B35396
-**Sector / stakeholder:** Health / hospital pharmacovigilance officer
+**Group J:** B40341 and B35396
+**Sector / stakeholder:** Health / Hospital pharmacovigilance officer
 **Problem:** Which drug adverse-event reports are likely to be *serious*, so that they can be reviewed first (SDG 3, Uganda NDP IV health pillar)?
 
 ## Data sources and collection
@@ -19,7 +19,7 @@ No credentials or API keys are used. Raw, clean and text files contain no person
 - Python 3.14.7 (macOS). Install packages: `pip install -r requirements.txt`
 - Random seed: **42** everywhere (`SEED = 42`); train/test split: `GroupShuffleSplit(test_size=0.25, random_state=42)` by drug.
 
-## How to reproduce (run in this order)
+## How to reproduce 
 1. `python3 01_collect_data.py` collects the raw and text data (needs internet; a few minutes).
 2. `PartA_Milestone1.ipynb` problem framing, cleaning, EDA, hypothesis tests; saves `B40341_B35396_clean.csv`.
 3. `PartB_Milestones2_3.ipynb` statistical model, ML models, comparison; saves `B40341_B35396_Stat_model.pkl`, `B40341_B35396_ML_model.pkl`, `B40341_B35396_recommended_model.pkl`.
