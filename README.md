@@ -24,7 +24,7 @@ No credentials or API keys are used. Raw, clean and text files contain no person
 2. `PartA_Milestone1.ipynb` problem framing, cleaning, EDA, hypothesis tests; saves `B40341_B35396_clean.csv`.
 3. `PartB_Milestones2_3.ipynb` statistical model, ML models, comparison; saves `B40341_B35396_Stat_model.pkl`, `B40341_B35396_ML_model.pkl`, `B40341_B35396_recommended_model.pkl`.
 4. `PartC_Milestone4.ipynb` text preprocessing, clustering, linking, recommendations.
-5. `streamlit run streamlit_app.py` launches the prototype (needs the recommended model and clean file in the same folder).
+5. `streamlit run streamlit_app.py` launches the prototype.
 
 ## Repository contents
 - `01_collect_data.py`: data collection script
