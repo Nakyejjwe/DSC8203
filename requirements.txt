@@ -2,7 +2,7 @@ numpy
 pandas
 scipy
 matplotlib
-scikit-learn
+scikit-learn==1.9.1
 statsmodels
 nltk
 streamlit
